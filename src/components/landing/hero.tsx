@@ -25,7 +25,7 @@ export function Hero() {
         <p className="mx-auto mt-6 max-w-2xl text-lg text-muted-foreground md:text-xl">
           Stop spending hours researching and writing. BlogAI generates
           publish-ready blog content that ranks on Google — so you can focus on
-          growing your business.
+          growing your business!
         </p>
 
         <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
