@@ -51,7 +51,7 @@ export function Navbar() {
     <header className="sticky top-0 z-50 w-full border-b bg-background/80 backdrop-blur">
       <div className="container mx-auto flex h-16 items-center justify-between px-4">
         <Link href="/" className="text-xl font-bold">
-          BlogAI
+          {process.env.NEXT_PUBLIC_SHOW_LAUNCHPAD_BRANDING === "true" ? "LaunchPad" : "BlogAI"}
         </Link>
 
         {/* Desktop nav */}
